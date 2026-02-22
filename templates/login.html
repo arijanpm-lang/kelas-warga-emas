@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Admin</title>
+</head>
+<body style="font-size:20px">
+
+<h2>Login Admin</h2>
+
+<form method="POST">
+    Kata Laluan:<br>
+    <input type="password" name="password" required><br><br>
+
+    <button type="submit">Login</button>
+</form>
+
+{% if error %}
+<p style="color:red">{{ error }}</p>
+{% endif %}
+
+</body>
+</html>

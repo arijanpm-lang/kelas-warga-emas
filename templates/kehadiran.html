@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Kehadiran Harian</title>
+</head>
+<body style="font-size:18px">
+
+<h2>Kehadiran Warga Emas</h2>
+<p>Tarikh: {{ tarikh }}</p>
+
+<form method="POST">
+
+<table border="1" cellpadding="8">
+<tr>
+    <th>Nama</th>
+    <th>Hadir</th>
+    <th>Tidak Hadir</th>
+</tr>
+
+{% for p in pelajar %}
+<tr>
+    <td>{{ p[1] }}</td>
+    <td>
+        <input type="radio" name="hadir_{{ p[0] }}" value="Hadir">
+    </td>
+    <td>
+        <input type="radio" name="hadir_{{ p[0] }}" value="Tidak Hadir">
+    </td>
+</tr>
+{% endfor %}
+</table>
+
+<br>
+<button type="submit">Simpan Kehadiran</button>
+
+</form>
+
+</body>
+</html>
